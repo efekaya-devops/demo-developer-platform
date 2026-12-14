@@ -32,4 +32,4 @@ piece standalone.
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-More platform engineering tools and help: [efekaya.io](https://efekaya.io).
+More platform engineering tools: [platform-engineering-toolkit](https://github.com/efekaya-devops/platform-engineering-toolkit). Help: [efekaya.io](https://efekaya.io).
