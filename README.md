@@ -27,3 +27,9 @@ their original commit history intact) so it's browsable in one place.
 Each folder keeps its own README and its own git history (merged in via
 `git subtree`, not squashed) — start there for the details on running any one
 piece standalone.
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+More platform engineering tools and help: [efekaya.io](https://efekaya.io).
